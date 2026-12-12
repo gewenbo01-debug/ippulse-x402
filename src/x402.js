@@ -89,7 +89,7 @@ export function buildPaymentRequiredBody({
                       },
                     }
                   : {
-                      bodyParams: {
+                      body: {
                         type: "object",
                         properties: {
                           ips: {
@@ -98,10 +98,11 @@ export function buildPaymentRequiredBody({
                             example: DEFAULT_SAMPLE_BATCH_IPS,
                           },
                         },
+                        required: ["ips"],
                       },
                     }),
               },
-              required: ["method"],
+              required: method === "GET" ? ["method", "queryParams"] : ["method", "body"],
             },
             output: {
               type: "object",

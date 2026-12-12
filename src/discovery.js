@@ -143,6 +143,8 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
       version: SERVICE_VERSION,
       description:
         "Zero-API-key IP geolocation, ASN/BGP, AWS/GCP/Cloudflare CIDR matching, Tor Exit, Spamhaus DROP & batch fraud screening via Base USDC (x402) and Streamable HTTP MCP.",
+      "x-guidance":
+        "Use FREE GET /api/sample/intel or /api/preview?ip=8.8.8.8 first. Use PAID GET /api/ip/intel ($0.003), GET /api/ip/risk ($0.005), or POST /api/ip/batch ($0.03) via Base USDC x402 for full 14,269-CIDR intelligence.",
       contact: {
         name: "gewenbo.eth",
         url: PAYMENT_PORTAL,
@@ -173,11 +175,8 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
         get: {
           summary: "Live IP geolocation, ASN, Cloud CIDR & Tor/Spamhaus intel ($0.003 Base USDC)",
           "x-payment-info": {
-            protocols: ["x402"],
-            pricingMode: "fixed",
-            price: "0.003",
-            currency: "USDC",
-            network: "eip155:8453",
+            protocols: [{ x402: { network: "eip155:8453", asset: "USDC" } }],
+            price: { mode: "fixed", amount: "0.003", currency: "USD" },
           },
           parameters: [
             {
@@ -198,11 +197,8 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
         get: {
           summary: "Deep IP fraud, reverse PTR & proxy risk screen ($0.005 Base USDC)",
           "x-payment-info": {
-            protocols: ["x402"],
-            pricingMode: "fixed",
-            price: "0.005",
-            currency: "USDC",
-            network: "eip155:8453",
+            protocols: [{ x402: { network: "eip155:8453", asset: "USDC" } }],
+            price: { mode: "fixed", amount: "0.005", currency: "USD" },
           },
           parameters: [
             {
@@ -226,11 +222,8 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
         post: {
           summary: "Batch screen up to 25 public IPs ($0.03 Base USDC)",
           "x-payment-info": {
-            protocols: ["x402"],
-            pricingMode: "fixed",
-            price: "0.03",
-            currency: "USDC",
-            network: "eip155:8453",
+            protocols: [{ x402: { network: "eip155:8453", asset: "USDC" } }],
+            price: { mode: "fixed", amount: "0.03", currency: "USD" },
           },
           requestBody: {
             required: true,
@@ -259,6 +252,7 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
       "/mcp": {
         post: {
           summary: "Streamable HTTP MCP endpoint (6 read-only annotated tools)",
+          security: [],
           responses: { "200": { description: "JSON-RPC 2.0 MCP response" } },
         },
       },
