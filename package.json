@@ -1,0 +1,27 @@
+{
+  "name": "ippulse-x402",
+  "version": "1.0.0",
+  "description": "Zero-API-key IP Geolocation, ASN/BGP, Cloud/Datacenter, Tor Exit, Spamhaus DROP & Batch Fraud Risk Intelligence API + MCP + $19 Shield Kit via x402 Base USDC.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "ippulse-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "x402",
+    "mcp",
+    "ip-intelligence",
+    "geolocation",
+    "asn",
+    "fraud-detection",
+    "tor-exit",
+    "spamhaus-drop",
+    "base-usdc"
+  ],
+  "author": "Gewenbo <gewenbo84@gmail.com>",
+  "license": "MIT"
+}

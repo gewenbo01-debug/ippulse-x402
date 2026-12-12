@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/ippulse-x402",
+  "description": "Zero-API-key IP Geolocation, ASN/BGP, AWS/GCP/Cloudflare CIDR, Tor Exit, Spamhaus DROP & Batch Fraud Risk Intel via x402 Base USDC & MCP.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/ippulse-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ippulse.psyverse.fun/mcp"
+    }
+  ]
+}
