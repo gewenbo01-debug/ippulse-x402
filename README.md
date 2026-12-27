@@ -1,5 +1,7 @@
 # IpPulse x402
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-ippulse-x402-6aa363ab/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-ippulse-x402-6aa363ab)
+
 Zero-API-key IP Geolocation, ASN/BGP, AWS/GCP/Cloudflare CIDR detection, Tor Exit, Spamhaus DROP/EDROP & Batch Fraud Risk Intelligence via Base USDC (x402), Streamable HTTP MCP, CLI, and a self-hostable $19 Fraud Shield Kit.
 
 ## Links
